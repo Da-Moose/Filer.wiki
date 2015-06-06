@@ -1,0 +1,1 @@
+Post all bugs here and i will try and fix them for the next update which is about every month or so depending if there is anything that needs to be changed.
